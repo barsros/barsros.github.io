@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://barsros.github.io/barsros/sitemap.txt
